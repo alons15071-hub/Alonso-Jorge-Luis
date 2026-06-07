@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-primary: #001736;
+  --color-brand-secondary: #00658d;
+  --color-brand-sky: #00a2e3;
+  --color-brand-accent: #00befd;
+  --color-brand-surface: #f9f9fc;
+}
+
+/* Base custom styles to ensure clean layout scrollbars and preview details */
+body {
+  font-family: var(--font-sans);
+  background-color: #0f172a; /* Nice background dark slate for the simulator device */
+  color: #1e293b;
+}
+
+/* Custom scrollbar styling for compact SaaS density viewports */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+

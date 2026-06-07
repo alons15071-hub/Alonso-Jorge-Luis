@@ -1,0 +1,6 @@
+{
+  "name": "Smart Launch Services",
+  "description": "Plataforma de gestión portuaria y servicios de lancha en puertos de Callao, Chancay, Paita y Pisco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
